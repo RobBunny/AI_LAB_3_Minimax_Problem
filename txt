@@ -1,0 +1,4 @@
+Algorithms:
+1) Minimax
+2) Alpha-Beta Pruning
+3) Monte Carlo Tree Search
